@@ -10,7 +10,7 @@
 - 💬 Ask me about **automation**
 
 
-- 📄 Know about my experiences [https://resumeupdated.tiiny.site/](resume)
+- 📄 Know about my experiences [resume](https://resumeupdated.tiiny.site/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
